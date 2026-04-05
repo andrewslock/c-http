@@ -1,0 +1,6 @@
+[submodule "deps/libevent"]
+	path = deps/libevent
+	url = https://github.com/libevent/libevent.git
+[submodule "deps/picohttpparser"]
+	path = deps/picohttpparser
+	url = https://github.com/h2o/picohttpparser.git
